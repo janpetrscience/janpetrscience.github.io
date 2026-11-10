@@ -10,6 +10,11 @@ nav_order: 2
 
 **<ins>preprints</ins>**
 
+[4] **New results on cyclic and ordered Ramsey numbers**\\
+with Gaurav Kucheriya and Jun Yan\\
+_arXiv 2611.08375_\\
+([arXiv](https://arxiv.org/abs/2611.08375))
+
 [3] **Cheeger-type inequalities for the second largest spectral gap from $1$ of the normalized Laplacian**\\
 with Lies Beers and Raffaella Mulas\\
 _arXiv 2606.08061_, submitted\\
