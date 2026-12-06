@@ -8,17 +8,12 @@ nav_order: 2
 
 (can also be seen on [Google Scholar](https://scholar.google.com/citations?user=mEUZ2YAAAAAJ))
 
-**<ins>preprints</ins>**
+**<ins>submitted</ins>**
 
-[4] **New results on cyclic and ordered Ramsey numbers**\\
+[3] **New results on cyclic and ordered Ramsey numbers**\\
 with Gaurav Kucheriya and Jun Yan\\
-_arXiv 2611.08375_\\
+_arXiv 2611.08375_, submitted\\
 ([arXiv](https://arxiv.org/abs/2611.08375))
-
-[3] **Cheeger-type inequalities for the second largest spectral gap from $1$ of the normalized Laplacian**\\
-with Lies Beers and Raffaella Mulas\\
-_arXiv 2606.08061_, submitted\\
-([arXiv](https://arxiv.org/abs/2606.08061))
 
 [2] **Ordered Ramsey and Turán numbers of alternating paths and their variants**\\
 with Gaurav Kucheriya, Allan Lo, Amedeo Sgueglia and Jun Yan\\
@@ -92,6 +87,13 @@ with Mikhail Beliayeu, Petr Chmel and Bhargav Narayanan\\
 _Electronic Communications in Probability_, Volume 24 (2019)\\
 ([journal](https://doi.org/10.1214/19-ECP276)) ([arXiv](https://arxiv.org/abs/1909.05616))
 
+**<ins>eternal preprints</ins>**
+
+[1] **Cheeger-type inequalities for the second largest spectral gap from $1$ of the normalized Laplacian**\\
+with Lies Beers and Raffaella Mulas\\
+_arXiv 2606.08061_, submitted\\
+([arXiv](https://arxiv.org/abs/2606.08061))
+
 **<ins>refereeing</ins>**
 
 I have experienced the peer review process from the other side thanks to:
@@ -104,3 +106,5 @@ I have experienced the peer review process from the other side thanks to:
 * [Graphs and Combinatorics](https://link.springer.com/journal/373)
 * [LATIN 2024](https://latin2024.cmm.uchile.cl)
 * [SODA 2027](https://www.siam.org/conferences-events/siam-conferences/soda27/)
+
+I have also contributed to [Mathematical Reviews](https://www.ams.org/publications/math-reviews/math-reviews)
