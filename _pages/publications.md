@@ -87,7 +87,7 @@ with Mikhail Beliayeu, Petr Chmel and Bhargav Narayanan\\
 _Electronic Communications in Probability_, Volume 24 (2019)\\
 ([journal](https://doi.org/10.1214/19-ECP276)) ([arXiv](https://arxiv.org/abs/1909.05616))
 
-**<ins>eternal preprints</ins>**
+**<ins>preprints</ins>**
 
 [1] **Cheeger-type inequalities for the second largest spectral gap from $1$ of the normalized Laplacian**\\
 with Lies Beers and Raffaella Mulas\\
