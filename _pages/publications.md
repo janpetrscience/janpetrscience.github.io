@@ -107,4 +107,4 @@ I have experienced the peer review process from the other side thanks to:
 * [LATIN 2024](https://latin2024.cmm.uchile.cl)
 * [SODA 2027](https://www.siam.org/conferences-events/siam-conferences/soda27/)
 
-I have also contributed to [Mathematical Reviews](https://www.ams.org/publications/math-reviews/math-reviews)
+I have also contributed to [Mathematical Reviews](https://www.ams.org/publications/math-reviews/math-reviews).
